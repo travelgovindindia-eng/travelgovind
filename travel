@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Varanasi",
+    "category": "Spiritual",
+    "state": "Uttar Pradesh",
+    "description": "Ancient city on the banks of the Ganges, famous for its ghats and temples.",
+    "key_attractions": ["Kashi Vishwanath Temple", "Dashashwamedh Ghat", "Ganga Aarti"],
+    "best_time_to_visit": "October to March"
+  },
+  {
+    "name": "Rishikesh",
+    "category": "Spiritual",
+    "state": "Uttarakhand",
+    "description": "Yoga capital of the world, gateway to the Himalayas.",
+    "key_attractions": ["Triveni Ghat", "Lakshman Jhula", "Parmarth Niketan"],
+    "best_time_to_visit": "February to May, September to November"
+  },
+  {
+    "name": "Goa",
+    "category": "Travel",
+    "state": "Goa",
+    "description": "Popular beach destination known for its nightlife and Portuguese heritage.",
+    "key_attractions": ["Calangute Beach", "Basilica of Bom Jesus", "Fort Aguada"],
+    "best_time_to_visit": "November to February"
+  },
+  {
+    "name": "Leh-Ladakh",
+    "category": "Travel",
+    "state": "Ladakh",
+    "description": "High-altitude cold desert, famous for monasteries and adventure sports.",
+    "key_attractions": ["Pangong Lake", "Nubra Valley", "Thiksey Monastery"],
+    "best_time_to_visit": "May to September"
+  },
+  {
+    "name": "Amritsar",
+    "category": "Spiritual",
+    "state": "Punjab",
+    "description": "Home to the Golden Temple, a major Sikh pilgrimage site.",
+    "key_attractions": ["Golden Temple", "Jallianwala Bagh", "Wagah Border"],
+    "best_time_to_visit": "October to March"
+  },
+  {
+    "name": "Jaipur",
+    "category": "Travel",
+    "state": "Rajasthan",
+    "description": "The Pink City, known for forts, palaces, and vibrant culture.",
+    "key_attractions": ["Amber Fort", "City Palace", "Hawa Mahal"],
+    "best_time_to_visit": "November to February"
+  },
+  {
+    "name": "Tirupati",
+    "category": "Spiritual",
+    "state": "Andhra Pradesh",
+    "description": "Famous for Sri Venkateswara Temple, one of the richest temples in India.",
+    "key_attractions": ["Tirumala Temple", "Sri Padmavathi Ammavari Temple"],
+    "best_time_to_visit": "September to February"
+  },
+  {
+    "name": "Kerala Backwaters",
+    "category": "Travel",
+    "state": "Kerala",
+    "description": "Scenic network of lakes, lagoons, and canals along the Arabian Sea coast.",
+    "key_attractions": ["Alleppey", "Kumarakom", "Houseboat Cruises"],
+    "best_time_to_visit": "November to February"
+  },
+  {
+    "name": "Haridwar",
+    "category": "Spiritual",
+    "state": "Uttarakhand",
+    "description": "Major pilgrimage city on the banks of the Ganga, known for Kumbh Mela.",
+    "key_attractions": ["Har Ki Pauri", "Chandi Devi Temple", "Ganga Aarti"],
+    "best_time_to_visit": "February to May, September to November"
+  },
+  {
+    "name": "Agra",
+    "category": "Travel",
+    "state": "Uttar Pradesh",
+    "description": "Home of the iconic Taj Mahal and other Mughal wonders.",
+    "key_attractions": ["Taj Mahal", "Agra Fort", "Fatehpur Sikri"],
+    "best_time_to_visit": "November to March"
+  }
+]
